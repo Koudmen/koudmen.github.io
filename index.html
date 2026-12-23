@@ -80,19 +80,19 @@
 
     <section id="telecharger">
       <h2>Télécharger</h2>
-      <p class="note" style="margin:-12px 0 20px"><span class="tag" data-version>Version 1.10.0</span></p>
+      <p class="note" style="margin:-12px 0 20px"><span class="tag" data-version>Version 1.11.0</span></p>
       <div class="dl">
-        <a class="card" data-asset="_x64-setup\.exe$" href="https://github.com/Koudmen/koudmen/releases/download/v1.10.0/koudmen_1.10.0_x64-setup.exe"><h3>Windows</h3><small>Installeur .exe · x86_64 · daemon dans WSL2</small></a>
-        <a class="card" data-asset="_amd64\.deb$" href="https://github.com/Koudmen/koudmen/releases/download/v1.10.0/koudmen_1.10.0_amd64.deb"><h3>Ubuntu / Debian</h3><small>Paquet .deb · x86_64</small></a>
-        <a class="card" data-asset="_aarch64\.dmg$" href="https://github.com/Koudmen/koudmen/releases/download/v1.10.0/Koudmen_1.10.0_aarch64.dmg"><h3>macOS</h3><small>Image .dmg · Apple Silicon</small></a>
+        <a class="card" data-asset="_x64-setup\.exe$" href="https://github.com/Koudmen/koudmen/releases/download/v1.11.0/koudmen_1.11.0_x64-setup.exe"><h3>Windows</h3><small>Installeur .exe · x86_64 · daemon dans WSL2</small></a>
+        <a class="card" data-asset="_amd64\.deb$" href="https://github.com/Koudmen/koudmen/releases/download/v1.11.0/koudmen_1.11.0_amd64.deb"><h3>Ubuntu / Debian</h3><small>Paquet .deb · x86_64</small></a>
+        <a class="card" data-asset="_aarch64\.dmg$" href="https://github.com/Koudmen/koudmen/releases/download/v1.11.0/Koudmen_1.11.0_aarch64.dmg"><h3>macOS</h3><small>Image .dmg · Apple Silicon</small></a>
       </div>
       <p class="note">Autres fichiers :
-        <a data-asset="\.msi$" href="https://github.com/Koudmen/koudmen/releases/download/v1.10.0/koudmen_1.10.0_x64_en-US.msi">Windows .msi</a> ·
-        <a data-asset="\.AppImage$" href="https://github.com/Koudmen/koudmen/releases/download/v1.10.0/koudmen_1.10.0_x86_64.AppImage">AppImage</a> ·
-        <a data-asset="\.rpm$" href="https://github.com/Koudmen/koudmen/releases/download/v1.10.0/koudmen-1.10.0-1.x86_64.rpm">Fedora .rpm</a> ·
-        <a data-asset="_x64\.dmg$" href="https://github.com/Koudmen/koudmen/releases/download/v1.10.0/Koudmen_1.10.0_x64.dmg">macOS Intel</a> ·
-        <a data-asset="^koudmend-x86_64-unknown-linux-gnu\.tar\.gz$" href="https://github.com/Koudmen/koudmen/releases/download/v1.10.0/koudmend-x86_64-unknown-linux-gnu.tar.gz">daemon pour WSL2</a> ·
-        <a data-asset="^SHA256SUMS\.txt$" href="https://github.com/Koudmen/koudmen/releases/download/v1.10.0/SHA256SUMS.txt">sommes SHA-256</a> ·
+        <a data-asset="\.msi$" href="https://github.com/Koudmen/koudmen/releases/download/v1.11.0/koudmen_1.11.0_x64_en-US.msi">Windows .msi</a> ·
+        <a data-asset="\.AppImage$" href="https://github.com/Koudmen/koudmen/releases/download/v1.11.0/koudmen_1.11.0_x86_64.AppImage">AppImage</a> ·
+        <a data-asset="\.rpm$" href="https://github.com/Koudmen/koudmen/releases/download/v1.11.0/koudmen-1.11.0-1.x86_64.rpm">Fedora .rpm</a> ·
+        <a data-asset="_x64\.dmg$" href="https://github.com/Koudmen/koudmen/releases/download/v1.11.0/Koudmen_1.11.0_x64.dmg">macOS Intel</a> ·
+        <a data-asset="^koudmend-x86_64-unknown-linux-gnu\.tar\.gz$" href="https://github.com/Koudmen/koudmen/releases/download/v1.11.0/koudmend-x86_64-unknown-linux-gnu.tar.gz">daemon pour WSL2</a> ·
+        <a data-asset="^SHA256SUMS\.txt$" href="https://github.com/Koudmen/koudmen/releases/download/v1.11.0/SHA256SUMS.txt">sommes SHA-256</a> ·
         <a href="https://github.com/Koudmen/koudmen/releases">toutes les versions</a></p>
       <p class="note">Les installeurs <strong>ne sont pas signés</strong>. Sur macOS, ouvrez l'application par clic droit › Ouvrir ; sur Windows, SmartScreen affichera un avertissement (« Informations complémentaires › Exécuter quand même »). Il vous faut <a href="https://claude.com/claude-code">Claude Code</a> installé et connecté à votre propre compte. Sous Windows, le daemon <code>koudmend</code> tourne dans WSL2 : voir <a href="https://github.com/Koudmen/koudmen#installer">l'installation</a>.</p>
     </section>
@@ -103,7 +103,7 @@
   </footer>
 </div>
 <script>
-// Liens de secours (1.10.0), remplacés au chargement par ceux de la dernière release. GitHub exclut les préversions de
+// Liens de secours (1.11.0), remplacés au chargement par ceux de la dernière release. GitHub exclut les préversions de
 // « releases/latest » : on lit donc la release la plus récente, préversions comprises.
 fetch("https://api.github.com/repos/Koudmen/koudmen/releases?per_page=1")
   .then(r => r.ok ? r.json() : Promise.reject(r.status))
