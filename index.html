@@ -5,27 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Koudmen — orchestrateur d'agents de code, 100 % Rust</title>
 <meta name="description" content="Koudmen pilote plusieurs agents de code en parallèle, chacun dans son worktree Git et son conteneur. Application de bureau 100 % Rust, sans Electron ni Docker.">
-<link rel="icon" href="icon-128.png">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0A4A37">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Koudmen">
+<meta property="og:url" content="https://koudmen.github.io/">
+<meta property="og:title" content="Koudmen — orchestrateur d'agents de code, 100 % Rust">
+<meta property="og:description" content="Koudmen pilote plusieurs agents de code en parallèle, chacun dans son worktree Git et son conteneur. Application de bureau 100 % Rust, sans Electron ni Docker.">
+<meta property="og:image" content="https://koudmen.github.io/partage-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Koudmen : vos agents de code vous donnent un coup de main.">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-  :root { --bg:#0E1013; --panel:#15181D; --line:#262A31; --text:#E6E8EB; --muted:#A9B1BC; --accent:#F5A524; --accent2:#FFC35C; }
+  :root { --bg:#0E1013; --panel:#15181D; --line:#262A31; --text:#E6E8EB; --muted:#A9B1BC; --accent:#4FD08C; --accent2:#4FD08C; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
   a { color:var(--accent2); }
   .wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
-  header { display:flex; align-items:center; gap:12px; padding:20px 0; }
-  header img { width:32px; height:32px; }
-  header strong { font-size:18px; }
+  header { display:flex; flex-wrap:wrap; align-items:center; gap:12px; padding:20px 0; }
+  header img { display:block; height:36px; width:auto; }
   header nav { margin-left:auto; display:flex; gap:20px; }
   header nav a { color:var(--muted); text-decoration:none; }
   header nav a:hover { color:var(--text); }
   .hero { padding:72px 0 56px; }
-  .tag { display:inline-block; font-size:13px; color:var(--accent2); border:1px solid #5A4417; border-radius:999px; padding:2px 12px; }
+  .tag { display:inline-block; font-size:13px; color:var(--accent2); border:1px solid #0A4A37; border-radius:999px; padding:2px 12px; }
   h1 { font-size:clamp(34px, 5vw, 56px); line-height:1.1; margin:20px 0 16px; max-width:820px; letter-spacing:-0.02em; }
   .lead { font-size:19px; color:var(--muted); max-width:680px; margin:0; }
   .def { margin:28px 0 0; color:var(--muted); font-style:italic; }
   .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
   .btn { display:inline-flex; align-items:center; min-height:44px; padding:0 18px; border-radius:8px; border:1px solid #2E333B; background:#1B1F25; color:var(--text); text-decoration:none; font-weight:500; }
-  .btn.pri { background:var(--accent); border-color:var(--accent); color:#16130C; font-weight:600; }
+  .btn.pri { background:var(--accent); border-color:var(--accent); color:#06281E; font-weight:600; }
   section { padding:48px 0; border-top:1px solid var(--line); }
   h2 { font-size:26px; margin:0 0 24px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
@@ -43,8 +56,7 @@
 <body>
 <div class="wrap">
   <header>
-    <img src="icon-128.png" alt="">
-    <strong>Koudmen</strong>
+    <img src="logo.svg" alt="Koudmen">
     <nav aria-label="Navigation">
       <a href="#fonctionnalites">Fonctionnalités</a>
       <a href="#telecharger">Télécharger</a>

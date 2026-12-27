@@ -1,0 +1,25 @@
+{
+  "name": "Koudmen",
+  "short_name": "Koudmen",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#0A4A37",
+  "background_color": "#F2F8F3",
+  "display": "browser"
+}
